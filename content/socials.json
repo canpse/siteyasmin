@@ -1,0 +1,23 @@
+[
+  {
+    "id": "instagram",
+    "platform": "Instagram",
+    "handle": "@yasminwildart",
+    "url": "https://www.instagram.com/yasminwildart/",
+    "primary": true
+  },
+  {
+    "id": "kofi",
+    "platform": "Ko-fi",
+    "handle": "yasminwildart",
+    "url": "https://ko-fi.com/yasminwildart",
+    "primary": true
+  },
+  {
+    "id": "bluesky",
+    "platform": "Bluesky",
+    "handle": "@yasminwildart.bsky.social",
+    "url": "https://bsky.app/profile/yasminwildart.bsky.social",
+    "primary": false
+  }
+]

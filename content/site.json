@@ -1,0 +1,51 @@
+{
+  "brand": {
+    "name": "Yasmin Wildart",
+    "tagline": {
+      "en": "Autistic illustrator creating emotional animal stories.",
+      "pt": "Ilustradora autista criando historias de animais com emocao."
+    }
+  },
+  "hero": {
+    "intro": {
+      "en": "I draw Warrior Cats fan art, Ginga-inspired scenes, and original animal characters with expressive color and calm composition.",
+      "pt": "Eu desenho fan arts de Warrior Cats, cenas inspiradas em Ginga e personagens animais autorais com cor expressiva e composicao calma."
+    }
+  },
+  "commissionStatus": "open",
+  "about": {
+    "shortBio": {
+      "en": "I am a young autistic illustrator focused on storytelling through animals.",
+      "pt": "Sou uma jovem ilustradora autista focada em contar historias por meio de animais."
+    },
+    "longBio": {
+      "en": "My work explores loyalty, friendship, and survival themes inspired by animal sagas. I enjoy clear communication, predictable workflows, and respectful collaboration with commissioners.",
+      "pt": "Meu trabalho explora temas de lealdade, amizade e sobrevivencia inspirados em sagas de animais. Eu gosto de comunicacao clara, fluxo previsivel e colaboracao respeitosa com clientes."
+    },
+    "tools": [
+      "Procreate",
+      "Clip Studio Paint",
+      "XP-Pen Deco"
+    ],
+    "loves": {
+      "en": [
+        "Warrior Cats original clans",
+        "Ginga dynamic action scenes",
+        "Forest atmospheres and moonlight"
+      ],
+      "pt": [
+        "Clans autorais de Warrior Cats",
+        "Cenas de acao inspiradas em Ginga",
+        "Atmosferas de floresta e luz da lua"
+      ]
+    },
+    "faqUrl": "https://ko-fi.com/yasminwildart"
+  },
+  "contact": {
+    "email": "hello@yasminwildart.com",
+    "preferredContact": {
+      "en": "Instagram DM (@yasminwildart)",
+      "pt": "DM no Instagram (@yasminwildart)"
+    }
+  }
+}

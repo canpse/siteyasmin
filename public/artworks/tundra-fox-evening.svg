@@ -1,0 +1,14 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Tundra Fox at Evening</title>
+  <desc id="d">Preview artwork placeholder with warm sky gradient.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7b066"/>
+      <stop offset="100%" stop-color="#e36f5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+  <rect x="0" y="760" width="1600" height="440" fill="#f2f3f5"/>
+  <text x="120" y="980" fill="#ffffff" font-size="80" font-family="Arial, sans-serif" font-weight="700">Tundra Fox at Evening</text>
+  <text x="122" y="1050" fill="#f7efe6" font-size="38" font-family="Arial, sans-serif">Other Animals • Finished • 2025</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Wolfpack Motion Sheet</title>
+  <desc id="d">Preview artwork placeholder with gesture lines.</desc>
+  <rect width="1600" height="1200" fill="#eceae4"/>
+  <g stroke="#2f3436" stroke-width="7" fill="none" opacity="0.55">
+    <path d="M180 760 C300 620, 420 620, 560 760"/>
+    <path d="M520 700 C640 560, 760 560, 900 700"/>
+    <path d="M860 760 C980 620, 1100 620, 1240 760"/>
+    <path d="M280 520 C390 390, 500 390, 620 520"/>
+    <path d="M760 500 C870 360, 980 360, 1100 500"/>
+  </g>
+  <text x="120" y="990" fill="#1f2325" font-size="80" font-family="Arial, sans-serif" font-weight="700">Wolfpack Motion Sheet</text>
+  <text x="122" y="1060" fill="#5b6265" font-size="38" font-family="Arial, sans-serif">Other Animals • Sketch • 2024</text>
+</svg>

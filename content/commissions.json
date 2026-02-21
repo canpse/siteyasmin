@@ -1,0 +1,135 @@
+{
+  "pricing": [
+    {
+      "id": "headshot",
+      "name": {
+        "en": "Headshot",
+        "pt": "Busto"
+      },
+      "basePrice": "USD 25+",
+      "notes": {
+        "en": "One character, simple background.",
+        "pt": "Um personagem, fundo simples."
+      }
+    },
+    {
+      "id": "halfbody",
+      "name": {
+        "en": "Half body",
+        "pt": "Meio corpo"
+      },
+      "basePrice": "USD 40+",
+      "notes": {
+        "en": "Includes small prop or atmosphere details.",
+        "pt": "Inclui pequeno acessorio ou detalhes de atmosfera."
+      }
+    },
+    {
+      "id": "fullbody",
+      "name": {
+        "en": "Full body",
+        "pt": "Corpo inteiro"
+      },
+      "basePrice": "USD 60+",
+      "notes": {
+        "en": "Dynamic pose, flat or textured background.",
+        "pt": "Pose dinamica, fundo chapado ou texturizado."
+      }
+    },
+    {
+      "id": "scene",
+      "name": {
+        "en": "Story scene",
+        "pt": "Cena narrativa"
+      },
+      "basePrice": "USD 90+",
+      "notes": {
+        "en": "Two characters plus environment.",
+        "pt": "Dois personagens mais ambiente."
+      }
+    }
+  ],
+  "canDo": {
+    "en": [
+      "Warrior Cats fan characters",
+      "Ginga-inspired action scenes",
+      "Original animal characters",
+      "Mood palettes and cinematic lighting"
+    ],
+    "pt": [
+      "Personagens fanmade de Warrior Cats",
+      "Cenas de acao inspiradas em Ginga",
+      "Personagens animais autorais",
+      "Paletas de humor e luz cinematografica"
+    ]
+  },
+  "wontDo": {
+    "en": [
+      "NSFW content",
+      "Hate symbols or extremist themes",
+      "Heavy gore",
+      "Exact style copy of another artist"
+    ],
+    "pt": [
+      "Conteudo NSFW",
+      "Simbolos de odio ou temas extremistas",
+      "Gore pesado",
+      "Copia exata do estilo de outro artista"
+    ]
+  },
+  "process": {
+    "en": [
+      "Send your idea, references, and deadline.",
+      "I confirm scope and final quote.",
+      "You receive a sketch for feedback.",
+      "After approval, I finish rendering.",
+      "Final file is delivered after payment confirmation."
+    ],
+    "pt": [
+      "Envie sua ideia, referencias e prazo.",
+      "Eu confirmo o escopo e o valor final.",
+      "Voce recebe um rascunho para feedback.",
+      "Apos aprovacao, eu finalizo a renderizacao.",
+      "Arquivo final entregue apos confirmacao do pagamento."
+    ]
+  },
+  "shop": {
+    "kofiUrl": "https://ko-fi.com/yasminwildart",
+    "featuredProducts": [
+      {
+        "id": "adoptable-forest-cat",
+        "name": {
+          "en": "Adoptable Forest Cat",
+          "pt": "Adoptavel Gato da Floresta"
+        },
+        "url": "https://ko-fi.com/s/example-forest-cat"
+      },
+      {
+        "id": "brush-pack-fur",
+        "name": {
+          "en": "Fur Brush Pack",
+          "pt": "Pacote de Brushes de Pelo"
+        },
+        "url": "https://ko-fi.com/s/example-fur-brush"
+      },
+      {
+        "id": "wallpaper-moonclan",
+        "name": {
+          "en": "Moonclan Wallpaper",
+          "pt": "Wallpaper CladoLua"
+        },
+        "url": "https://ko-fi.com/s/example-moonclan"
+      }
+    ]
+  },
+  "formTemplate": {
+    "subjectPrefix": {
+      "en": "Commission Request",
+      "pt": "Pedido de Comissao"
+    },
+    "footerNote": {
+      "en": "Thank you for your time. Please answer in my preferred contact channel.",
+      "pt": "Obrigada pelo seu tempo. Por favor, responda no meu canal de contato preferido."
+    }
+  }
+}

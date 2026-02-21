@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "moonclan-patrol",
+    "title": {
+      "en": "Moonclan Patrol",
+      "pt": "Patrulha da CladoLua"
+    },
+    "year": 2026,
+    "tags": ["warrior-cats", "finished"],
+    "image": "/artworks/moonclan-patrol.svg",
+    "width": 1600,
+    "height": 1200,
+    "alt_en": "Three warrior cats crossing a moonlit forest path.",
+    "alt_pt": "Tres gatos guerreiros atravessando uma trilha na floresta iluminada pela lua.",
+    "description": {
+      "en": "A patrol piece focused on teamwork and moonlight atmosphere.",
+      "pt": "Uma arte de patrulha focada em trabalho em equipe e atmosfera de luar."
+    },
+    "originalUrl": "https://www.instagram.com/p/C0Moonclan01/",
+    "featured": true
+  },
+  {
+    "slug": "silverfang-study",
+    "title": {
+      "en": "Silverfang Expression Study",
+      "pt": "Estudo de Expressoes da PresaPrata"
+    },
+    "year": 2026,
+    "tags": ["warrior-cats", "sketch"],
+    "image": "/artworks/silverfang-study.svg",
+    "width": 1600,
+    "height": 1200,
+    "alt_en": "A sheet of cat head sketches with different expressions.",
+    "alt_pt": "Uma folha de estudos de cabecas de gato com expressoes diferentes.",
+    "description": {
+      "en": "Sketch sheet used to define personality and emotion range.",
+      "pt": "Folha de estudo usada para definir personalidade e faixa de emocao."
+    },
+    "originalUrl": "https://www.instagram.com/p/C0Silver02/",
+    "featured": true
+  },
+  {
+    "slug": "ginga-duo-run",
+    "title": {
+      "en": "Ginga Duo Run",
+      "pt": "Corrida em Dupla Ginga"
+    },
+    "year": 2025,
+    "tags": ["ginga", "finished"],
+    "image": "/artworks/ginga-duo-run.svg",
+    "width": 1600,
+    "height": 1200,
+    "alt_en": "Two dogs running fast through snowy terrain.",
+    "alt_pt": "Dois caes correndo rapido em terreno com neve.",
+    "description": {
+      "en": "Action-focused fan art inspired by dramatic chase scenes.",
+      "pt": "Fan art de acao inspirada em cenas dramaticas de perseguicao."
+    },
+    "originalUrl": "https://www.instagram.com/p/C0Ginga03/",
+    "featured": true
+  },
+  {
+    "slug": "tundra-fox-evening",
+    "title": {
+      "en": "Tundra Fox at Evening",
+      "pt": "Raposa da Tundra ao Entardecer"
+    },
+    "year": 2025,
+    "tags": ["other-animals", "finished"],
+    "image": "/artworks/tundra-fox-evening.svg",
+    "width": 1600,
+    "height": 1200,
+    "alt_en": "A fox standing on snow under a warm orange sky.",
+    "alt_pt": "Uma raposa em cima da neve sob um ceu laranja ao entardecer.",
+    "description": {
+      "en": "Color study balancing warm sky with cool shadows.",
+      "pt": "Estudo de cor equilibrando ceu quente com sombras frias."
+    },
+    "originalUrl": "https://www.instagram.com/p/C0Fox04/",
+    "featured": true
+  },
+  {
+    "slug": "wolfpack-motion-sheet",
+    "title": {
+      "en": "Wolfpack Motion Sheet",
+      "pt": "Folha de Movimento de Lobos"
+    },
+    "year": 2024,
+    "tags": ["other-animals", "sketch"],
+    "image": "/artworks/wolfpack-motion-sheet.svg",
+    "width": 1600,
+    "height": 1200,
+    "alt_en": "Quick line sketches of wolves running and jumping.",
+    "alt_pt": "Rascunhos rapidos de lobos correndo e saltando.",
+    "description": {
+      "en": "Gesture practice for movement clarity and anatomy rhythm.",
+      "pt": "Pratica de gesto para clareza de movimento e ritmo de anatomia."
+    },
+    "originalUrl": "https://www.instagram.com/p/C0Wolf05/",
+    "featured": true
+  },
+  {
+    "slug": "healer-cat-herbs",
+    "title": {
+      "en": "Healer Cat and Herbs",
+      "pt": "Gata Curandeira e Ervas"
+    },
+    "year": 2024,
+    "tags": ["warrior-cats", "finished"],
+    "image": "/artworks/healer-cat-herbs.svg",
+    "width": 1600,
+    "height": 1200,
+    "alt_en": "A medicine cat sorting herbs in a quiet den.",
+    "alt_pt": "Uma gata curandeira organizando ervas em uma toca tranquila.",
+    "description": {
+      "en": "A quiet narrative scene centered on care and routine.",
+      "pt": "Uma cena narrativa calma centrada em cuidado e rotina."
+    },
+    "originalUrl": "https://www.instagram.com/p/C0Healer06/",
+    "featured": true
+  },
+  {
+    "slug": "sunrise-lion-cub",
+    "title": {
+      "en": "Sunrise Lion Cub",
+      "pt": "Filhote de Leao ao Nascer do Sol"
+    },
+    "year": 2023,
+    "tags": ["other-animals", "finished"],
+    "image": "/artworks/sunrise-lion-cub.svg",
+    "width": 1600,
+    "height": 1200,
+    "alt_en": "A lion cub looking at the horizon in early morning light.",
+    "alt_pt": "Um filhote de leao olhando o horizonte na luz da manha.",
+    "description": {
+      "en": "A warm scene exploring hopeful color palettes.",
+      "pt": "Uma cena quente explorando paletas de cor esperancosas."
+    },
+    "originalUrl": "https://www.instagram.com/p/C0Lion07/",
+    "featured": false
+  }
+]

@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #f9f5ee;
+  --color-paper: #ffffff;
+  --color-ink: #1d2423;
+  --color-muted: #58605b;
+  --color-focus: #1f6a63;
+}
+
+@theme inline {
+  --font-sans: var(--font-nunito);
+  --font-mono: var(--font-source-code-pro);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  padding: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 10%, #fff8ee 0, transparent 35%),
+    radial-gradient(circle at 80% 0%, #e5efe9 0, transparent 30%),
+    var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-nunito), "Segoe UI", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
